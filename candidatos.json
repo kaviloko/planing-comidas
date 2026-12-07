@@ -1,0 +1,621 @@
+{
+  "actualizado": "2026-12-07T14:11:10+00:00",
+  "candidatos": {
+    "pechuga-pollo": [
+      {
+        "sku": "21235",
+        "nombre": "PECHUGA DE POLLO MARINADA, CORTADO Y EMPANADO",
+        "marca": null
+      },
+      {
+        "sku": "21647",
+        "nombre": "Pechuga de Pollo Cocida con sabor ahumado",
+        "marca": "Hacendado"
+      },
+      {
+        "sku": "25460",
+        "nombre": "PECHUGA DE POLLO CAMPO BANDEJA",
+        "marca": null
+      },
+      {
+        "sku": "2791",
+        "nombre": "FILETE DE PECHUGA DE POLLO",
+        "marca": null
+      },
+      {
+        "sku": "2833",
+        "nombre": "PECHUGA DE POLLO MARINADA A LA FINAS HIERBAS CON AGUA AÑADIDA",
+        "marca": ""
+      },
+      {
+        "sku": "3682",
+        "nombre": "FILETE DE PECHUGA DE POLLO",
+        "marca": ""
+      },
+      {
+        "sku": "3724",
+        "nombre": "FILETE DE PECHUGA DE POLLO",
+        "marca": null
+      },
+      {
+        "sku": "56661",
+        "nombre": "Fiambre de pechuga de pollo cocida",
+        "marca": "Hacendado"
+      },
+      {
+        "sku": "63322",
+        "nombre": "Delicias de pollo ultracongeladas. Piezas de pechuga de pollo con empanado a base de maíz.",
+        "marca": "Hacendado"
+      },
+      {
+        "sku": "8667",
+        "nombre": "Pechuga de Pollo Cocida",
+        "marca": "Hacendado"
+      },
+      {
+        "sku": "17460",
+        "nombre": "CARNE DE PECHUGA DE POLLO MARINADA, CORTADA Y EMPANADA",
+        "marca": ""
+      },
+      {
+        "sku": "18106",
+        "nombre": "Pechuga de Pollo cocida con sabor ahumado",
+        "marca": "Hacendado"
+      }
+    ],
+    "arroz": [
+      {
+        "sku": "12509",
+        "nombre": "Crujiente barrita de barquillo cubierto de chocolate con leche y con relleno (38%) con cacao y arroz inflado (6%)",
+        "marca": "Tokke"
+      },
+      {
+        "sku": "12756",
+        "nombre": "Arroz con verduras ultracongelado",
+        "marca": "Hacendado"
+      },
+      {
+        "sku": "12782",
+        "nombre": "Arroz marinera ultracongelado",
+        "marca": "Hacendado"
+      },
+      {
+        "sku": "13848",
+        "nombre": "Bebida de avellanas y arroz UHT",
+        "marca": "Hacendado"
+      },
+      {
+        "sku": "13849",
+        "nombre": "Bebida de avellanas y arroz UHT",
+        "marca": "Hacendado"
+      },
+      {
+        "sku": "14013",
+        "nombre": "TORTITAS DE ARROZ. PRODUCTO DE ARROZ EXTRUSIONADO",
+        "marca": "Hacendado"
+      },
+      {
+        "sku": "14141",
+        "nombre": "TORTITAS DE ARROZ CHOCOLATE BLANCO SABOR YOGUR. PRODUCTO DE ARROZ EXTRUSIONADO CON CHOCOLATE BLANCO SABOR YOGUR",
+        "marca": "Hacendado"
+      },
+      {
+        "sku": "14142",
+        "nombre": "Producto de arroz extrusionado con chocolate con leche",
+        "marca": "Hacendado"
+      },
+      {
+        "sku": "19866",
+        "nombre": "Arroz campestre ultracongelado",
+        "marca": "Hacendado"
+      },
+      {
+        "sku": "20893",
+        "nombre": "Arroz de pescado",
+        "marca": "Hacendado"
+      },
+      {
+        "sku": "21450",
+        "nombre": "Cereales de arroz, trigo y avena extrusionados y chocolateados rellenos con leche cubierto con chocolate blanco.",
+        "marca": "Hacendado"
+      },
+      {
+        "sku": "22279",
+        "nombre": "Arroz procesado",
+        "marca": "Sabroz"
+      },
+      {
+        "sku": "22280",
+        "nombre": "Arroz Basmati procesado",
+        "marca": "Sabroz"
+      },
+      {
+        "sku": "22281",
+        "nombre": "Arroz Integral procesado.",
+        "marca": "Sabroz"
+      },
+      {
+        "sku": "22767",
+        "nombre": "Plato preparado de arroz de ibéricos con setas refrigerado",
+        "marca": "Hacendado"
+      }
+    ],
+    "pasta-garbanzos": [],
+    "atun-natural": [
+      {
+        "sku": "12911",
+        "nombre": "Atún Listado Natural",
+        "marca": "Hacendado"
+      },
+      {
+        "sku": "18018",
+        "nombre": "Atún Claro Natural",
+        "marca": "Hacendado"
+      }
+    ],
+    "tomate-triturado": [
+      {
+        "sku": "16043",
+        "nombre": "Tomate triturado. Categoría extra",
+        "marca": "Hacendado"
+      },
+      {
+        "sku": "16044",
+        "nombre": "Tomate triturado. Categoría extra",
+        "marca": "Hacendado"
+      }
+    ],
+    "merluza": [
+      {
+        "sku": "16562",
+        "nombre": "FINGERS DE MERLUZA. PRECOCINADO ULTRACONGELADO",
+        "marca": "Hacendado"
+      },
+      {
+        "sku": "26761",
+        "nombre": "Medallones de merluza del Cabo ultracongelados",
+        "marca": "Hacendado"
+      },
+      {
+        "sku": "26763",
+        "nombre": "Rodajas de merluza del Cabo ultracongeladas",
+        "marca": "Hacendado"
+      },
+      {
+        "sku": "27548",
+        "nombre": "PRODUCTO ELABORADO A BASE DE MERLUZA Y LANGOSTINO",
+        "marca": ""
+      },
+      {
+        "sku": "60954",
+        "nombre": "Caprichos de merluza",
+        "marca": "Hacendado"
+      },
+      {
+        "sku": "63101",
+        "nombre": "FILETES DE MERLUZA AL HUEVO. PRECOCINADO ULTRACONGELADO",
+        "marca": "Hacendado"
+      },
+      {
+        "sku": "63140",
+        "nombre": "MERLUZA EMPANADA. PRECOCINADO ULTRACONGELADO",
+        "marca": "Hacendado"
+      },
+      {
+        "sku": "63151",
+        "nombre": "PALITO DE MERLUZA A LA ROMANA. PRECOCINADO ULTRACONGELADO",
+        "marca": "Hacendado"
+      },
+      {
+        "sku": "63159",
+        "nombre": "FIGURITAS DE MERLUZA EMPANADAS. PRECOCINADO ULTRACONGELADO",
+        "marca": "Hacendado"
+      },
+      {
+        "sku": "87734",
+        "nombre": "Filete de merluza rebozada",
+        "marca": null
+      },
+      {
+        "sku": "9280",
+        "nombre": "Alimento Infantil. Verduritas con Merluza .",
+        "marca": "Hero Solo"
+      },
+      {
+        "sku": "63170",
+        "nombre": "VARITAS DE MERLUZA. PRECOCINADO ULTRACONGELADO",
+        "marca": "Hacendado"
+      }
+    ],
+    "judias-verdes": [],
+    "patata": [
+      {
+        "sku": "11670",
+        "nombre": "Patatas bravas con salsa allioli y salsa brava",
+        "marca": "Hacendado"
+      },
+      {
+        "sku": "13069",
+        "nombre": "Patatas fritas con sabor a queso de cabra y cebolla caramelizada con azúcar y edulcorante",
+        "marca": "Hacendado"
+      },
+      {
+        "sku": "13404",
+        "nombre": "Plato preparado ultracongelado. Mezcla pollo con verduras, patata y aroma.",
+        "marca": "Hacendado"
+      },
+      {
+        "sku": "14960",
+        "nombre": "PASTA ALIMENTICIA FRESCA AL HUEVO RELLENA DE CARNE DE CERDO ESTOFADA Y PURÉ DE PATATA",
+        "marca": "Hacendado"
+      },
+      {
+        "sku": "15286",
+        "nombre": "Patatas prefritas con piel, ultracongeladas",
+        "marca": "Hacendado"
+      },
+      {
+        "sku": "15534",
+        "nombre": "Patatas Primera",
+        "marca": "Hacendado"
+      },
+      {
+        "sku": "15589",
+        "nombre": "Patatas Fritas Onduladas 150g",
+        "marca": "Hacendado"
+      },
+      {
+        "sku": "15810",
+        "nombre": "Aperitivo frito de patata",
+        "marca": "Hacendado"
+      },
+      {
+        "sku": "17581",
+        "nombre": "Patata ultracongelada",
+        "marca": "Hacendado"
+      },
+      {
+        "sku": "19904",
+        "nombre": "Patatas ralladas con condimentos, pre-fritas y congeladas.",
+        "marca": "Hacendado"
+      },
+      {
+        "sku": "20931",
+        "nombre": "Producto de aperitivo a base de patata con sabor dulce picante",
+        "marca": "Hacendado"
+      },
+      {
+        "sku": "22245",
+        "nombre": "Patatas fritas",
+        "marca": "Hacendado"
+      },
+      {
+        "sku": "23264",
+        "nombre": "Puré de Patata",
+        "marca": "Hacendado"
+      },
+      {
+        "sku": "33624",
+        "nombre": "Patatas fritas Paja",
+        "marca": "Hacendado"
+      },
+      {
+        "sku": "5398",
+        "nombre": "Patatas fritas en aceite de oliva (33%)",
+        "marca": "Hacendado"
+      }
+    ],
+    "lentejas": [
+      {
+        "sku": "11628",
+        "nombre": "CREMA DE LENTEJAS",
+        "marca": "Hacendado"
+      },
+      {
+        "sku": "26101",
+        "nombre": "Lentejas a la Riojana",
+        "marca": "Hacendado"
+      },
+      {
+        "sku": "26116",
+        "nombre": "Lentejas a la Jardinera",
+        "marca": "Hacendado"
+      },
+      {
+        "sku": "6106",
+        "nombre": "Pasta de harina de lentejas rojas",
+        "marca": "Felicia"
+      },
+      {
+        "sku": "88407",
+        "nombre": "Ración de lentejas con chorizo",
+        "marca": "Listo para Comer"
+      },
+      {
+        "sku": "9298",
+        "nombre": "Alimento Infantil. Lentejas con Verduritas Jamón .",
+        "marca": "Hero Solo"
+      }
+    ],
+    "huevos": [
+      {
+        "sku": "15768",
+        "nombre": "12 Huevos de gallinas camperas",
+        "marca": ""
+      },
+      {
+        "sku": "30167",
+        "nombre": "24 huevos frescos de gallinas criadas sueltas en el gallinero. Peso neto mínimo 1400 gramos. Categoría A. Huevos Guillen.",
+        "marca": ""
+      },
+      {
+        "sku": "31010",
+        "nombre": "6 Huevos cocidos Hacendado.",
+        "marca": null
+      },
+      {
+        "sku": "31011",
+        "nombre": "Huevos frescos de codorniz",
+        "marca": ""
+      },
+      {
+        "sku": "31310",
+        "nombre": "6 Huevos de gallinas camperas",
+        "marca": ""
+      },
+      {
+        "sku": "31504",
+        "nombre": "Huevos frescos",
+        "marca": ""
+      },
+      {
+        "sku": "31505",
+        "nombre": "12 huevos frescos de gallinas sueltas en el gallinero. Clase M (>=53 a <63 gramos). Categoría A. Huevos Guillén.",
+        "marca": ""
+      },
+      {
+        "sku": "31540",
+        "nombre": "6 huevos de gallinas sueltas en el gallinero",
+        "marca": ""
+      },
+      {
+        "sku": "31592",
+        "nombre": "12 huevos frescos de gallinas sueltas en el gallinero. Clase XL (73g o más). Categoría A. Huevos Guillen.",
+        "marca": ""
+      }
+    ],
+    "pan-integral": [
+      {
+        "sku": "12049.1",
+        "nombre": "Pan integral Trigo 100%  (ovalado)",
+        "marca": ""
+      },
+      {
+        "sku": "12049.2",
+        "nombre": "Pan integral Trigo 100%  (ovalado)",
+        "marca": ""
+      },
+      {
+        "sku": "13445",
+        "nombre": "PAN TOSTADO ELABORADO CON HARINA INTEGRAL DE TRIGO 100%",
+        "marca": "Hacendado"
+      },
+      {
+        "sku": "14961",
+        "nombre": "Pan de molde integral de trigo espelta (58%), trigo y cebada 100% integral",
+        "marca": "Hacendado"
+      },
+      {
+        "sku": "17572",
+        "nombre": "Producto de panadería con harina de trigo integral y semillas de sésamo",
+        "marca": "Wasa"
+      },
+      {
+        "sku": "21576",
+        "nombre": "PAN ELABORADO CON HARINA INTEGRAL DE TRIGO 30%",
+        "marca": ""
+      },
+      {
+        "sku": "21596.1",
+        "nombre": "Pan especial elaborado con harina integral de trigo espelta 100%*",
+        "marca": ""
+      },
+      {
+        "sku": "21596.2",
+        "nombre": "Pan especial elaborado con harina integral de trigo espelta 100%*",
+        "marca": ""
+      },
+      {
+        "sku": "21960",
+        "nombre": "Pan especial elaborado con harina integral de trigo.",
+        "marca": "Hacendado"
+      },
+      {
+        "sku": "22388",
+        "nombre": "Pan especial elaborado con harina integral de trigo 100%*",
+        "marca": ""
+      },
+      {
+        "sku": "23643",
+        "nombre": "Pan de molde 100% integral (trigo y cebada)",
+        "marca": "Hacendado"
+      },
+      {
+        "sku": "60354",
+        "nombre": "Pan especial elaborado con harina de TRIGO integral 98,6%*, harina de malta de CEBADA integral 0,9%*, harina de TRIGO espelta integral 0,3%* y harin a de CENTENO integral 0,2%* congelado",
+        "marca": ""
+      },
+      {
+        "sku": "82150",
+        "nombre": "Producto de panadería con avena - Para elaborar 100 g de producto se han utilizado 57 g de cereales integrales.",
+        "marca": "Wasa"
+      },
+      {
+        "sku": "82295",
+        "nombre": "Pan de molde integral con avena 35%",
+        "marca": "Hacendado"
+      },
+      {
+        "sku": "82328",
+        "nombre": "PAN DE MOLDE ELABORADO CON HARINA INTEGRAL DE TRIGO Y CEBADA 100%",
+        "marca": "Hacendado"
+      }
+    ],
+    "avena": [
+      {
+        "sku": "83558",
+        "nombre": "Pan especial rebanado 5 semillas elaborado con harina integral de trigo (26%), semillas de girasol, sésamo, avena, linaza y mijo",
+        "marca": ""
+      },
+      {
+        "sku": "9369",
+        "nombre": "Media hogaza de pan especial 100% integral (harina integral de trigo (90%), harina integral de avena (10%)) con copos de avena (4%), semillas de girasol (2%) y semillas de sésamo (2%)",
+        "marca": "Hacendado"
+      }
+    ],
+    "yogur-natural": [
+      {
+        "sku": "20210",
+        "nombre": "Yogur Natural Desnatado - 0% Materia Grasa - 0% Azúcares Añadidos*",
+        "marca": "Hacendado"
+      },
+      {
+        "sku": "20221",
+        "nombre": "Yogur desnatado natural con edulcorantes. 0% Materia Grasa, 0% Azúcares Añadidos*",
+        "marca": "Hacendado"
+      },
+      {
+        "sku": "20260",
+        "nombre": "YOGUR NATURAL",
+        "marca": "Danone"
+      },
+      {
+        "sku": "20287",
+        "nombre": "Yogur natural de leche entera de cabra",
+        "marca": "Hacendado"
+      },
+      {
+        "sku": "20512",
+        "nombre": "Yogur natural al estilo griego",
+        "marca": "Hacendado"
+      },
+      {
+        "sku": "20559",
+        "nombre": "Yogur Natural Al Estillo Griego",
+        "marca": "Hacendado"
+      },
+      {
+        "sku": "20584",
+        "nombre": "Yogur Natural Azucarado",
+        "marca": "Hacendado"
+      },
+      {
+        "sku": "21358",
+        "nombre": "Yogur natural al estilo griego",
+        "marca": "Hacendado"
+      },
+      {
+        "sku": "22313",
+        "nombre": "Yogur Natural de leche entera",
+        "marca": "Hacendado"
+      },
+      {
+        "sku": "52421",
+        "nombre": "Yogur natural al estilo griego",
+        "marca": "Hacendado"
+      },
+      {
+        "sku": "52441",
+        "nombre": "Yogur natural azucarado al estilo griego",
+        "marca": "Hacendado"
+      },
+      {
+        "sku": "20247",
+        "nombre": "Yogur natural",
+        "marca": "La Fageda"
+      },
+      {
+        "sku": "20248",
+        "nombre": "Yogur natural azucarado",
+        "marca": "La Fageda"
+      }
+    ],
+    "leche-semidesnatada": [
+      {
+        "sku": "10381",
+        "nombre": "Leche semidesnatada UHT de vaca",
+        "marca": "Hacendado"
+      },
+      {
+        "sku": "10382",
+        "nombre": "Leche semidesnatada UHT de vaca",
+        "marca": "Hacendado"
+      },
+      {
+        "sku": "10502",
+        "nombre": "Leche UHT SEMIDESNATADA",
+        "marca": "Asturiana"
+      },
+      {
+        "sku": "10505",
+        "nombre": "Leche UHT semidesnatada",
+        "marca": "Asturiana"
+      },
+      {
+        "sku": "10531",
+        "nombre": "Leche UHT semidesnatada",
+        "marca": "Asturiana"
+      },
+      {
+        "sku": "10541",
+        "nombre": "Leche semidesnatada UHT",
+        "marca": "Hacendado"
+      },
+      {
+        "sku": "10542",
+        "nombre": "Leche semidesnatada UHT",
+        "marca": "Hacendado"
+      },
+      {
+        "sku": "10545",
+        "nombre": "Leche semidesnatada de vaca UHT sin lactosa",
+        "marca": "Hacendado"
+      },
+      {
+        "sku": "10546",
+        "nombre": "Leche semidesnatada de vaca UHT sin lactosa",
+        "marca": "Hacendado"
+      },
+      {
+        "sku": "10644",
+        "nombre": "Bebida de café con leche semidesnatada, pasterizada, 1.2% materia grasa",
+        "marca": "Hacendado"
+      },
+      {
+        "sku": "10666",
+        "nombre": "Bebida de café con leche semidesnatada, pasterizada, 1.3% materia grasa",
+        "marca": "Hacendado"
+      },
+      {
+        "sku": "10672",
+        "nombre": "Bebida de café con leche semidesnatada, pasterizada, 2.4% materia grasa",
+        "marca": "Hacendado"
+      },
+      {
+        "sku": "10683",
+        "nombre": "Leche Semidesnatada de vaca UHT enriquecida con proteinas. calcio y vitaminas A.D.E y acido fólico.",
+        "marca": "Hacendado"
+      },
+      {
+        "sku": "10685",
+        "nombre": "Leche semidesnatada de vaca UHT enriquecida con proteínas, calcio y vitaminas A, D, E y Ácido Fólico",
+        "marca": "Hacendado"
+      },
+      {
+        "sku": "10712",
+        "nombre": "Leche UHT semidesnatada",
+        "marca": "Asturiana"
+      }
+    ]
+  }
+}
