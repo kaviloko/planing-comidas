@@ -1,0 +1,16 @@
+[
+  {"id": "pechuga-pollo", "nombre": "Pechuga de pollo", "buscar": ["pechuga", "pollo"], "sku": ""},
+  {"id": "arroz", "nombre": "Arroz blanco", "buscar": ["arroz"], "sku": ""},
+  {"id": "pasta-garbanzos", "nombre": "Pasta de garbanzos", "buscar": ["pasta", "garbanzo"], "sku": ""},
+  {"id": "atun-natural", "nombre": "Atún al natural", "buscar": ["atún", "natural"], "sku": ""},
+  {"id": "tomate-triturado", "nombre": "Tomate triturado", "buscar": ["tomate", "triturado"], "sku": ""},
+  {"id": "merluza", "nombre": "Merluza congelada", "buscar": ["merluza"], "sku": ""},
+  {"id": "judias-verdes", "nombre": "Judías verdes congeladas", "buscar": ["judías", "verdes"], "sku": ""},
+  {"id": "patata", "nombre": "Patata", "buscar": ["patata"], "sku": ""},
+  {"id": "lentejas", "nombre": "Lentejas secas", "buscar": ["lentejas"], "sku": ""},
+  {"id": "huevos", "nombre": "Huevos", "buscar": ["huevos"], "sku": ""},
+  {"id": "pan-integral", "nombre": "Pan integral", "buscar": ["pan", "integral"], "sku": ""},
+  {"id": "avena", "nombre": "Harina de avena", "buscar": ["harina", "avena"], "sku": ""},
+  {"id": "yogur-natural", "nombre": "Yogur natural", "buscar": ["yogur", "natural"], "sku": ""},
+  {"id": "leche-semidesnatada", "nombre": "Leche semidesnatada", "buscar": ["leche", "semidesnatada"], "sku": ""}
+]
