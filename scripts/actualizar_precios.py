@@ -28,7 +28,11 @@ def leer_precios(tar_bytes):
     """Devuelve {sku: fila} de Mercadona en la zona indicada, la fecha más reciente."""
     tar = tarfile.open(fileobj=io.BytesIO(tar_bytes), mode="r:gz")
     patron = re.compile(rf"data/chain={CADENA}/zone={ZONA}/date=(\d{{4}}-\d{{2}}-\d{{2}})/prices\.parquet$")
-    candidatos = [(m.group(1), m.name) for m in tar.getmembers() if (m := patron.match(m.name))]
+    candidatos = []
+    for miembro in tar.getmembers():
+        coincide = patron.match(miembro.name)
+        if coincide:
+            candidatos.append((coincide.group(1), miembro.name))
     if not candidatos:
         raise SystemExit("No hay precios de Mercadona en la zona " + ZONA)
     fecha, ruta = max(candidatos)
