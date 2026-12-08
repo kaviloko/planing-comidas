@@ -23,7 +23,13 @@
       "pasta",
       "garbanzo"
     ],
-    "sku": ""
+    "sku": "",
+    "precio_manual": {
+      "precio": 2.29,
+      "formato": "250 g",
+      "tienda": "Froiz",
+      "nota": "Gallo Nature garbanzo 250 g; no es de Mercadona, precio fijo introducido a mano"
+    }
   },
   {
     "id": "atun-natural",
@@ -58,7 +64,7 @@
       "judías",
       "verdes"
     ],
-    "sku": ""
+    "sku": "61283"
   },
   {
     "id": "patata",
@@ -91,7 +97,7 @@
       "pan",
       "integral"
     ],
-    "sku": ""
+    "sku": "82328"
   },
   {
     "id": "avena",
