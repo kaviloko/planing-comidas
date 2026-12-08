@@ -1,6 +1,63 @@
 {
-  "actualizado": "2026-12-07T14:11:10+00:00",
-  "fecha_precios": "2026-12-06",
+  "actualizado": "2026-12-08T08:25:05+00:00",
+  "fecha_precios": "2026-12-07",
   "zona": "mad1",
-  "productos": {}
+  "productos": {
+    "pechuga-pollo": {
+      "sku": "25460",
+      "nombre": "Pechugas enteras de pollo certificado alimentado con un 50% de maíz",
+      "precio": 5.23,
+      "precio_referencia": 9.5,
+      "formato_referencia": "kg",
+      "oferta": false
+    },
+    "atun-natural": {
+      "sku": "12911",
+      "nombre": "Atún listado al natural Hacendado",
+      "precio": 3.0,
+      "precio_referencia": 11.112,
+      "formato_referencia": "kg",
+      "oferta": false
+    },
+    "tomate-triturado": {
+      "sku": "16043",
+      "nombre": "Tomate triturado Hacendado",
+      "precio": 1.0,
+      "precio_referencia": 1.25,
+      "formato_referencia": "kg",
+      "oferta": false
+    },
+    "merluza": {
+      "sku": "26763",
+      "nombre": "Rodajas de merluza del Cabo Hacendado ultracongeladas",
+      "precio": 6.2,
+      "precio_referencia": 10.334,
+      "formato_referencia": "kg",
+      "oferta": false
+    },
+    "huevos": {
+      "sku": "15768",
+      "nombre": "Huevos de gallinas camperas",
+      "precio": 3.35,
+      "precio_referencia": 3.35,
+      "formato_referencia": "dc",
+      "oferta": false
+    },
+    "yogur-natural": {
+      "sku": "20210",
+      "nombre": "Yogur natural Hacendado 0% MG 0% azúcares añadidos",
+      "precio": 1.05,
+      "precio_referencia": 1.4,
+      "formato_referencia": "kg",
+      "oferta": false
+    },
+    "leche-semidesnatada": {
+      "sku": "10381",
+      "nombre": "Leche semidesnatada Hacendado",
+      "precio": 4.98,
+      "precio_referencia": 0.83,
+      "formato_referencia": "L",
+      "oferta": false
+    }
+  }
 }
