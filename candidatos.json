@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-08T08:25:05+00:00",
+  "actualizado": "2026-12-09T08:59:07+00:00",
   "candidatos": {
     "arroz": [
       {
@@ -79,7 +79,6 @@
       }
     ],
     "pasta-garbanzos": [],
-    "judias-verdes": [],
     "patata": [
       {
         "sku": "11670",
@@ -187,83 +186,6 @@
         "sku": "9298",
         "nombre": "Alimento Infantil. Lentejas con Verduritas Jamón .",
         "marca": "Hero Solo"
-      }
-    ],
-    "pan-integral": [
-      {
-        "sku": "12049.1",
-        "nombre": "Pan integral Trigo 100%  (ovalado)",
-        "marca": ""
-      },
-      {
-        "sku": "12049.2",
-        "nombre": "Pan integral Trigo 100%  (ovalado)",
-        "marca": ""
-      },
-      {
-        "sku": "13445",
-        "nombre": "PAN TOSTADO ELABORADO CON HARINA INTEGRAL DE TRIGO 100%",
-        "marca": "Hacendado"
-      },
-      {
-        "sku": "14961",
-        "nombre": "Pan de molde integral de trigo espelta (58%), trigo y cebada 100% integral",
-        "marca": "Hacendado"
-      },
-      {
-        "sku": "17572",
-        "nombre": "Producto de panadería con harina de trigo integral y semillas de sésamo",
-        "marca": "Wasa"
-      },
-      {
-        "sku": "21576",
-        "nombre": "PAN ELABORADO CON HARINA INTEGRAL DE TRIGO 30%",
-        "marca": ""
-      },
-      {
-        "sku": "21596.1",
-        "nombre": "Pan especial elaborado con harina integral de trigo espelta 100%*",
-        "marca": ""
-      },
-      {
-        "sku": "21596.2",
-        "nombre": "Pan especial elaborado con harina integral de trigo espelta 100%*",
-        "marca": ""
-      },
-      {
-        "sku": "21960",
-        "nombre": "Pan especial elaborado con harina integral de trigo.",
-        "marca": "Hacendado"
-      },
-      {
-        "sku": "22388",
-        "nombre": "Pan especial elaborado con harina integral de trigo 100%*",
-        "marca": ""
-      },
-      {
-        "sku": "23643",
-        "nombre": "Pan de molde 100% integral (trigo y cebada)",
-        "marca": "Hacendado"
-      },
-      {
-        "sku": "60354",
-        "nombre": "Pan especial elaborado con harina de TRIGO integral 98,6%*, harina de malta de CEBADA integral 0,9%*, harina de TRIGO espelta integral 0,3%* y harin a de CENTENO integral 0,2%* congelado",
-        "marca": ""
-      },
-      {
-        "sku": "82150",
-        "nombre": "Producto de panadería con avena - Para elaborar 100 g de producto se han utilizado 57 g de cereales integrales.",
-        "marca": "Wasa"
-      },
-      {
-        "sku": "82295",
-        "nombre": "Pan de molde integral con avena 35%",
-        "marca": "Hacendado"
-      },
-      {
-        "sku": "82328",
-        "nombre": "PAN DE MOLDE ELABORADO CON HARINA INTEGRAL DE TRIGO Y CEBADA 100%",
-        "marca": "Hacendado"
       }
     ],
     "avena": [

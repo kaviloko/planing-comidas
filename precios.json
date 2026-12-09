@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-08T08:25:05+00:00",
-  "fecha_precios": "2026-12-07",
+  "actualizado": "2026-12-09T08:59:07+00:00",
+  "fecha_precios": "2026-12-08",
   "zona": "mad1",
   "productos": {
     "pechuga-pollo": {
@@ -20,10 +20,10 @@
       "oferta": false
     },
     "tomate-triturado": {
-      "sku": "16043",
+      "sku": "16044",
       "nombre": "Tomate triturado Hacendado",
-      "precio": 1.0,
-      "precio_referencia": 1.25,
+      "precio": 0.55,
+      "precio_referencia": 1.375,
       "formato_referencia": "kg",
       "oferta": false
     },
@@ -35,12 +35,28 @@
       "formato_referencia": "kg",
       "oferta": false
     },
+    "judias-verdes": {
+      "sku": "61283",
+      "nombre": "Judía verde plana Hacendado ultracongelada",
+      "precio": 1.3,
+      "precio_referencia": 1.3,
+      "formato_referencia": "kg",
+      "oferta": false
+    },
     "huevos": {
       "sku": "15768",
       "nombre": "Huevos de gallinas camperas",
       "precio": 3.35,
       "precio_referencia": 3.35,
       "formato_referencia": "dc",
+      "oferta": false
+    },
+    "pan-integral": {
+      "sku": "82328",
+      "nombre": "Pan de molde 100% integral Hacendado",
+      "precio": 0.9,
+      "precio_referencia": 1.957,
+      "formato_referencia": "kg",
       "oferta": false
     },
     "yogur-natural": {
