@@ -83,6 +83,13 @@ def main():
         json.dump({"actualizado": ahora, "fecha_precios": fecha, "zona": ZONA, "productos": salida}, f, ensure_ascii=False, indent=2)
     with open("candidatos.json", "w", encoding="utf-8") as f:
         json.dump({"actualizado": ahora, "candidatos": coincidencias}, f, ensure_ascii=False, indent=2)
+    # Catálogo completo de la zona (todos los productos con precio), para buscar cualquier producto
+    completo = [
+        {"sku": sku, "nombre": f.get("display_name") or "", "precio": f.get("unit_price"), "formato": f.get("reference_format")}
+        for sku, f in precios.items() if f.get("unit_price") is not None
+    ]
+    with open("catalogo.json", "w", encoding="utf-8") as f:
+        json.dump({"actualizado": ahora, "fecha_precios": fecha, "zona": ZONA, "productos": completo}, f, ensure_ascii=False)
 
     print(f"Precios de {fecha}: {len(salida)} productos con sku, {len(pendientes)} pendientes de elegir.")
 
